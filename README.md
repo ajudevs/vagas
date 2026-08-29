@@ -4,6 +4,8 @@
 # Vagas Aracaju
 Espaço para divulgação de vagas para desenvolvedores em Sergipe
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/ajudevs/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 Este projeto foi baseado no frontendbr/vagas :heart:
 https://github.com/frontendbr/vagas
 
